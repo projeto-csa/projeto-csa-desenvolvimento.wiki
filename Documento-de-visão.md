@@ -138,7 +138,7 @@
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Nosso Produto</b></td>
-    <td class="tg-031e"> Faz uma integração entre modelos de foruns e de wikis .</td>
+    <td class="tg-031e"> Faz uma integração entre modelos de foruns e de wikis . E que justamente por ter um escopo mais delimitado, podemos apresentar de forma mais direta e intuitiva as funcionalidade necessárias</td>
   </tr>
 </table>
 
